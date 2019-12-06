@@ -15,5 +15,11 @@
 
 ### Prepare your script
 
-1. Change floating ip in `droplet1.tf`, `droplet2.tf` and `droplet3.tf` to yours
-2. 
+1. Change floating ip's in `droplet1.tf`, `droplet2.tf` and `droplet3.tf` to yours
+2. Change ip's in `start` to yours
+3. Change DigitalOcean token in `start` to yours
+
+### Start deployment
+
+To start deployment use `start` script 
+
